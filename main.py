@@ -3,7 +3,7 @@ import pyperclip
 
 clipboard = ClipboardManager()
 
-pyperclip.copy("Hello, World!")
+pyperclip.copy("Hello, Germany!")
 clipboard.save_clipboard(1)
 
 pyperclip.copy("Hello, China!")
